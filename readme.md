@@ -46,13 +46,3 @@ Make sure you have a web browser installed.
 Contributions are welcome! Please fork the repository and create a pull request. Also, star this repo and follow me for quick PR acceptance.
 
 - Don't forget to add your info in contribution/content.md and image in contribution/images
-
-## License
-
-This project is licensed under the MIT License.
-
-## Contact
-
-For any questions or feedback, please contact me on [LinkedIn](https://www.linkedin.com/in/syedmoazamali/). 
-
-Enjoy the quiz!
